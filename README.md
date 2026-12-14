@@ -1,3 +1,4 @@
+**(não terminado)**
 # SensIA
 
 Projeto científico desenvolvido para o 2° Challenge da **Residência em Inteligência Artificial**, promovida pelo Instituto Eldorado em parceria com a Pontifícia Universidade Católica de Campinas (PUC-Campinas).
@@ -38,7 +39,3 @@ O desenvolvimento do SensIA está organizado em diferentes branches, cada um ded
 | [Dataset](https://github.com/sophiagodoy/SensIA/tree/Dataset) | Dataset utilizado no projeto. |
 | [Rede Neural e RAG (entregas do dia 13/11)](https://github.com/sophiagodoy/SensIA/tree/Entrega-13/11/26) | Implementação da MLP e do RAG.|
 | [Sistema Multiagente integrado com APIs e com orquestrador (entregas do dia 27/11)](https://github.com/sophiagodoy/SensIA/tree/Entrega-27/11)  | Desenvolvimento do sistema multiagente composto pelo Agente Conversacional e pelo Agente Recomendador, integrados a APIs e coordenados por um orquestrador responsável por gerenciar a comunicação e a interação entre os agentes.|
-
-
-
-(não terminado)
