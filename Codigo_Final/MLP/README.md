@@ -7,3 +7,6 @@ Esta pasta contém os artefatos da MLP treinada para integração e classificaç
 **configuracao.json:** configuração do treinamento;
 
 **modelo_mlp_tensorflow.keras:** Modelo TensorFlow/Keras.
+
+### Código do Desenvolvimento
+O código-fonte utilizado para a criação, configuração e treinamento da rede neural MLP está disponível em 
