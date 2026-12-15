@@ -23,14 +23,34 @@ Desenvolver uma solução multiagente baseada em inteligência artificial que co
 
 - Contribuir para a promoção do bem-estar, incentivando a autonomia dos usuários e a escolha consciente de conteúdos audiovisuais por meio de informações claras e acessíveis.
 
-## Agentes
+## Organização do projeto
+
+O SensIA utiliza uma **arquitetura modular**, composta por dois agentes especializados que se comunicam por meio de um orquestrador. Essa estrutura permite distribuir as responsabilidades entre os componentes e coordenar suas interações durante a execução do sistema.
+
+
+### Agentes
 
 | Agente | Função Principal | 
 |--------|---------|
 | Agente 1 - Agente Conversacional  | Responsável por interagir com o usuário, apresentar os resultados das análises das características visuais extraídas, consultar artigos científicos por meio de RAG e fornecer explicações fundamentadas. Também coordena a comunicação com o Agente Recomendador quando receber uma recomendação de um vídeo.  |
 | Agente 2 - Agente Recomendador | Responsável por consultar o dataset de vídeos previamente analisados, identificar conteúdos com temáticas semelhantes e menor intensidade de características visuais e enviar as recomendações ao Agente Conversacional.  |
 
-## Organização do projeto
+### Orquestrador
+coordena o fluxo de comunicação entre os agentes, direcionando as solicitações e integrando as respostas para garantir o funcionamento conjunto dos componentes.
+
+
+### Outros componentes de apoio:
+
+**Rede neural MLP:** utilizada na classificação temática dos vídeos;
+
+**RAG:** responsável por recuperar informações de uma base documental para fundamentar as respostas;
+
+**MLflow:** ferramenta utilizada como apoio às práticas de MLOps (Machine Learning Operations), permitindo acompanhar e organizar os experimentos de aprendizado de máquina, registrar parâmetros, métricas e artefatos dos modelos.
+
+Essa organização modular, aliada ao uso de ferramentas de MLOps, contribui para a rastreabilidade dos experimentos, a manutenção e a evolução dos componentes do SensIA.
+
+
+## Branches das entregas
 O desenvolvimento do SensIA está organizado em diferentes branches, cada um dedicado a uma etapa ou componente do projeto.
 
 | Branch | Descrição |
